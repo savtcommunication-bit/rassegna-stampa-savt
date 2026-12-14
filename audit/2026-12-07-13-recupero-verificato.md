@@ -1,0 +1,22 @@
+# Audit di recupero parziale — 7–13 dicembre 2026
+
+Ricerca manuale del 14 dicembre. Tutte le schede elencate qui sono state aperte; accesso e date controllati nei limiti del testo restituito. Non si attesta monitoraggio integrale delle 50+50 fonti, delle 12 categorie o dei 13 dossier. Escluso TGR pronto soccorso del 6 dicembre, fuori periodo; il nuovo seguito ANSA del 7 è distinto. Accessi bloccati per Il Sole 24 Ore, Corriere, BBC, Franceinfo, Les Echos, The National Scotland, Politico; AostaSera protezione anti-bot sul concorso. Query individuali su tutte le 11 fonti locali; risultati aggregati non attribuibili a ogni fonte. Precedente audit parziale Italia non riutilizzato come attestazione delle verifiche. Controllate tutte le 15 edizioni indicizzate per evitare la ripetizione di Pensami, nessuna corrispondenza testuale.
+
+- Eurostat — 11 dicembre 2026 — Tasso di occupazione stabile nel terzo trimestre 2026 — https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4 — ANTEPRIMA, FREE
+- La Vanguardia — 11 dicembre 2026 — Gli addetti alla sicurezza di El Prat si preparano allo sciopero di Natale dopo il mancato accordo con l’azienda — https://www.lavanguardia.com/local/baix-llobregat/20261211/11706308/empleados-seguridad-prat-preparan-huelga-navidad-lograr-acuerdo-empresa.html — ANTEPRIMA, FREE
+- ISTAT — 11 dicembre 2026 — Il mercato del lavoro – III trimestre 2026 — https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/ — ANTEPRIMA, FREE
+- Valledaostaglocal.it — 13 dicembre 2026 — GS, scontro tra azienda e sindacati: sciopero il 23 dicembre, chiusi i negozi anche alla vigilia di Natale — https://www.valledaostaglocal.it/2026/12/13/amp/argomenti/economia/articolo/gs-scontro-tra-azienda-e-sindacati-sciopero-il-23-dicembre-chiusi-i-negozi-anche-alla-vigilia-di.html — ANTEPRIMA, FREE
+- La Stampa — 11 dicembre 2026 — Ex Ilva verso Arvedi, il Mimit convoca i sindacati per il 17 dicembre — https://www.lastampa.it/economia/2026/12/11/news/ex_ilva_arvedi_mimit_sindacati_17_dicembre-15824944/ — ANTEPRIMA, PAYWALL
+- La Prima Linea — 10 dicembre 2026 — Cogne Acciai, il confronto sull’integrativo riprende il 17 dicembre — https://www.laprimalinea.it/2026/12/10/mobile/leggi-notizia/argomenti/economia-16/articolo/cogne-acciai-il-confronto-sullintegrativo-riprende-il-17-dicembre.html — ANTEPRIMA, FREE
+- Gazzetta Matin — 9 dicembre 2026 — Medici di famiglia in Valle d’Aosta: ne mancano 30 ma c’è un accordo per migliorare la risposta ai pazienti — https://www.gazzettamatin.com/2026/12/09/medici-di-famiglia-valle-daosta-ne-mancano-30-ma-ce-un-accordo-per-migliorare-la-risposta-ai-pazienti/ — ANTEPRIMA, FREE
+- ANSA — 7 dicembre 2026 — Sanitari in fuga da pronto soccorso, ordine infermieri chiede confronto — https://www.ansa.it/valledaosta/notizie/sanita_regionale/2026/12/07/sanitari-in-fuga-da-pronto-soccorsoordine-infermieri-chiede-confronto_a0286835-5380-4087-9ff0-c3e6bfe9ca91.html — ANTEPRIMA, ACCESSO CON CONSENSO
+- Informazione Fiscale — 11 dicembre 2026 — Manovra 2027: dietrofront superbonus, voucher IA per le imprese. Ancora stallo sulle pensioni — https://www.informazionefiscale.it/manovra-2027-novita-emendamenti-governo-superbonus-voucher-imprese-pensioni — ANTEPRIMA, FREE
+- Orizzonte Scuola — 13 dicembre 2026 — Manovra 2027, organici, sostegno, stipendi e previdenza: passano il “primo taglio” 47 emendamenti vicini alle richieste ANIEF. Ora la corsa per i “segnalati” — https://www.orizzontescuola.it/manovra-2027-organici-sostegno-stipendi-e-previdenza-passano-il-primo-taglio-47-emendamenti-vicini-alle-richieste-anief-ora-la-corsa-per-i-segnalati/ — ANTEPRIMA, FREE
+
+Contratti:
+- [VERTENZA] Sanità privata — ordine del giorno della Conferenza delle Regioni, 10 dicembre — https://www.regioni.it/comunicato-stampa/2026/12/10/conferenza-delle-regioni-approvato-odg-per-il-rinnovo-del-ccnl-sanita-privata-665381/
+- [PIATTAFORMA] Calzature industria — richiesta di rinnovo 2027–2029, 11 dicembre — https://www.cisl.it/ccnl-calzature-rinnovo-210-euro/
+
+Strumento: https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.pensami-simulatore-scenari-pensionistici.pensami---simulatore-scenari-pensionistici.html
+
+Pubblicazione ufficiale non autorizzata come completa: anteprima separata, non modifica index.html o archivio.
