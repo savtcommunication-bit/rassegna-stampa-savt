@@ -49,9 +49,14 @@ Edizione di recupero svolta il 28 dicembre; inclusione di notizie pubblicate dal
 
 - ABI, 21/12: [credito bancario, rinnovo in trattativa](https://www.abi.it/rinnovo-del-contratto-nazionale-del-credito-prosegue-il-confronto-tra-abi-e-organizzazioni-sindacali/).
 - Camera, [articolo 10 del DL 62/2026](https://temi.camera.it/leg19/provvedimento/a-c-2700-salario-giusto-incentivi-all-occupazione-e-contrasto-al-caporalato-digitale.html), riscontro NT+ del 23/12: [decorrenza gennaio](https://ntpluslavoro.ilsole24ore.com/art/contratti-scaduti-prima-maggio-2026-gennaio-l-anticipo-rinnovi-AJEWbSuC).
-- [CNEL](https://www.cnel.it/archivio-contratti/entra-nell-archivio), verificato direttamente. Non risulta lo stesso collegamento nelle quattro precedenti edizioni consultate; non verificato l’intero storico.
+- [Istat – Rivaluta](https://www.istat.it/dati/calcolatori/rivalutazioni/), verificato direttamente il 28 dicembre: servizio gratuito con registrazione per il confronto degli indici dei prezzi e delle retribuzioni contrattuali. Controllo di tutte le 17 edizioni precedenti disponibili nell’archivio: non risulta già proposto. Sostituisce l’archivio CNEL, che era già presente nelle edizioni del 9–15 e 16–22 novembre.
 - [Dossier Camera](https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm) e [calendario Senato](https://www.senato.it/service/PDF/PDFServer/DF/451165.pdf#page=1): fonti ufficiali sullo stato dell'iter.
 
 ## Controlli redazionali
 
 18 notizie, senza URL delle notizie principali identici a quelli delle quattro precedenti edizioni (23–29 novembre, 30 novembre–6 dicembre, 7–13 e 14–20 dicembre). Aggiornamenti su vertenze e manovra intenzionali. Nessun doppione di URL tra notizie selezionate. Ancore interne valide e identificativi univoci; quattro immagini originali (logo e tre testatine) mantenute identiche; CSS della precedente edizione preservato. Verifica strutturale, non render grafico completo. Fonti estere con titoli in italiano. Le informazioni giudiziarie sono attribuite alle fonti e non presentate come responsabilità accertate. L'indice archivio precedente viene conservato, con nuova voce aggiunta; la homepage viene aggiornata solo dopo aver salvato l'edizione.
+
+
+## Rettifica redazionale del 28 dicembre
+
+Su indicazione di Genny, evidenza aggiornata: Cogne Acciai Speciali, inchiesta UIL, voto Camera sulla Finanziaria. Nessun articolo rimosso; homepage e copia d’archivio aggiornate con il nuovo strumento.
