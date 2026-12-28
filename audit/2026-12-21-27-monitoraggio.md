@@ -60,3 +60,7 @@ Edizione di recupero svolta il 28 dicembre; inclusione di notizie pubblicate dal
 ## Rettifica redazionale del 28 dicembre
 
 Su indicazione di Genny, evidenza aggiornata: Cogne Acciai Speciali, inchiesta UIL, voto Camera sulla Finanziaria. Nessun articolo rimosso; homepage e copia d’archivio aggiornate con il nuovo strumento.
+
+## Sostituzione definitiva dello strumento, su approvazione di Genny
+
+[ETUI – Confronto delle relazioni industriali tra Paesi europei](https://www.worker-participation.eu/it/National-Industrial-Relations/Compare-Countries): pagina consultata direttamente, selezione pubblica di Paesi e temi, nessuna registrazione richiesta. Non risulta lo stesso strumento nelle 17 edizioni precedenti. Sostituisce Rivaluta, che richiede registrazione. Il resto dell’edizione è invariato.
